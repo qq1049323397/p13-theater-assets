@@ -1,21 +1,21 @@
 {
   "version": "v1",
-  "ref": "v0.7.1",
+  "ref": "v0.7.2",
   "repo": "qq1049323397/p13-theater-assets",
-  "builtAt": "2026-12-05T17:03:17.430Z",
+  "builtAt": "2026-12-05T17:17:28.371Z",
   "obfuscated": true,
   "files": {
     "p13-core.min.js": {
-      "bytes": 124031,
-      "sha256": "18255f64e512138b8f761d1ef44e41abb395a960a62e7dd7463251b18329e077"
+      "bytes": 123734,
+      "sha256": "e0b1fd9be6b052638c206980e0d1f25c5ec9ceec0183c5245c8103fc9607dc82"
     },
     "p13-ui.min.js": {
-      "bytes": 58781,
-      "sha256": "ee3fdca59b682cc35a821fd943119b3e447f58a9b26ab6cfc65592c14279780f"
+      "bytes": 62734,
+      "sha256": "4aaefedcfb294a1391eccae3b9e6ab0d1931803e127815316b6a4ab97f5b2e53"
     },
     "p13-battle.min.js": {
-      "bytes": 275054,
-      "sha256": "cb6ad75cdbe183b066aa41b29c0a2402398535aa4feef63dfe2385c44b22b674"
+      "bytes": 278479,
+      "sha256": "2bf4816253b7c6152c261a3303abb0cebe5dcbf6d20259520ceff49aa1658395"
     }
   }
 }
